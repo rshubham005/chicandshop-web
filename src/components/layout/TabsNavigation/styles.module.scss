@@ -1,0 +1,302 @@
+// Tabs Navigation Styles
+// Migrated from Angular TabsPage
+
+.tabs {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+  pointer-events: none;
+}
+
+// FAB Button
+.fab {
+  position: absolute;
+  bottom: calc(max(env(safe-area-inset-bottom, 0px) + 24px, 24px) + 60px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1001;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+  pointer-events: auto;
+
+  &:hover {
+    transform: translateX(-50%) scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  }
+
+  &:active {
+    transform: translateX(-50%) scale(0.95);
+  }
+
+  svg {
+    color: #333;
+    width: 24px;
+    height: 24px;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.resellFabBtn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.fabBadge {
+  position: absolute;
+  z-index: 99;
+  top: 5px;
+  right: 5px;
+  background-color: var(--color-danger);
+  color: #fff;
+  height: 16px;
+  min-width: 16px;
+  border-radius: 100%;
+  padding: 2px 4px;
+  font-size: 0.6em;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.tabBadge {
+  position: absolute;
+  z-index: 99;
+  top: 8px;
+  right: 4px;
+  background-color: var(--color-danger);
+  color: #fff;
+  height: 16px;
+  min-width: 16px;
+  border-radius: 100%;
+  padding: 2px 4px;
+  font-size: 0.6em;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.badgeOne {
+  padding: 2px 5px;
+}
+
+.badgeTwo {
+  padding: 2px 3px;
+  font-size: 0.55em;
+}
+
+// Tab Bar
+.tabBar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  padding-bottom: max(env(safe-area-inset-bottom, 0px) + 24px, 24px);
+  background: transparent;
+  border: 0;
+  box-shadow: 0 -4px 8px -4px rgba(0, 0, 0, 0.2);
+  border-radius: 20px 20px 0 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 60px;
+  pointer-events: auto;
+}
+
+.tabButton {
+  background: var(--color-light);
+  color: var(--color-medium);
+  position: relative;
+  width: 20%;
+  height: 100%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  padding: 0;
+  border-radius: 0;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    transition: color 0.2s;
+  }
+
+  &.active {
+    color: var(--color-dark);
+
+    .activeIcon {
+      color: var(--color-dark);
+      fill: var(--color-dark);
+    }
+  }
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+}
+
+.tabButton.profile {
+  margin-right: 0;
+  border-top-right-radius: 18px;
+}
+
+.tabButton.wishlist {
+  margin-left: 0;
+  border-top-left-radius: 18px;
+}
+
+// FAB Placeholder
+.fabPlaceholder {
+  width: 20%;
+  height: 100%;
+  position: relative;
+
+  svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+
+    path {
+      fill: var(--color-light);
+    }
+  }
+}
+
+// Safe Space
+.safeSpace {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: max(env(safe-area-inset-bottom, 0px) + 24px, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-light);
+  padding-bottom: 8px;
+  pointer-events: auto;
+}
+
+.safeText {
+  color: #8a1538;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+// Web FAB (for desktop/tablet web - not used in mobile tabs)
+.webFab {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 1000;
+
+  .fabButton {
+    width: 120px;
+    max-height: 40px;
+    padding: 0.5rem 1rem;
+    border-radius: 24px;
+    background: #fff;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
+    font-size: 13px;
+    font-weight: 500;
+
+    &.dark {
+      background: #000;
+      color: #fff;
+    }
+
+    &.animate {
+      opacity: 0;
+      transform: scale(0.8);
+    }
+
+    &:hover {
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+      transform: translateY(-2px);
+    }
+  }
+
+  .fabList {
+    margin-bottom: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    .fabButton {
+      width: 120px;
+      height: 32px;
+      border-radius: 8px;
+      background: transparent;
+
+      &.resellBtn {
+        background: #000;
+        color: #fff;
+
+        &:hover {
+          background: #333;
+        }
+      }
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 767px) {
+  .tabBar {
+    height: 56px;
+  }
+
+  .fab {
+    width: 52px;
+    height: 52px;
+    bottom: max(env(safe-area-inset-bottom, 0px) + 20px, 20px);
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  .resellFabBtn {
+    width: 52px;
+    height: 52px;
+  }
+}
+

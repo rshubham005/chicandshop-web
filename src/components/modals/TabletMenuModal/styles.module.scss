@@ -1,0 +1,236 @@
+// Tablet Menu Modal Styles
+// Migrated from Angular TabletMenuModalComponent
+
+.tabletMenu {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  overflow: hidden;
+}
+
+.menuContainer {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.menuGrid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  height: 100%;
+  overflow: hidden;
+}
+
+// Gender Column (Left)
+.genderColumn {
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.genderList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.genderButton {
+  width: 100%;
+  padding: 1rem;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  text-align: left;
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  position: relative;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+
+  &.menuHighlight {
+    border-bottom: 2px solid #000;
+    font-weight: 600;
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+}
+
+// Category Column (Right)
+.categoryColumn {
+  overflow-y: auto;
+  max-height: 90vh;
+  padding: 1rem;
+}
+
+.viewAllButton {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  transition: all 0.2s;
+
+  &:hover {
+    border-color: #999;
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+}
+
+.categoryList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.categoryItem {
+  margin-bottom: 0.5rem;
+}
+
+.categoryButton {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  text-align: left;
+  color: #333;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  position: relative;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+
+  &.menuHighlight {
+    border-bottom: 2px solid #000;
+    font-weight: 600;
+  }
+}
+
+.subCategoryList {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0 1rem;
+  border-left: 2px solid #e0e0e0;
+  padding-left: 1rem;
+}
+
+.subCategoryButton {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  text-align: left;
+  color: #666;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #000;
+  }
+
+  &.menuHighlight {
+    border-bottom: 2px solid #000;
+    font-weight: 600;
+    color: #000;
+  }
+}
+
+// Footer
+.footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
+  padding: 1rem;
+  background-color: #f9f9f9;
+}
+
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+
+  button {
+    background: none;
+    border: none;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s;
+
+    &:hover {
+      color: var(--color-primary);
+      text-decoration: underline;
+    }
+  }
+}
+
+.languageSelector {
+  margin-bottom: 0.75rem;
+
+  label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 0.85rem;
+    color: #666;
+  }
+}
+
+.languageSelect {
+  width: 100%;
+  max-width: 200px;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  font-size: 0.85rem;
+  color: #333;
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+    border-color: var(--color-primary);
+  }
+}
+
+.version {
+  font-size: 0.75rem;
+  color: #999;
+  text-align: center;
+}
+
+// Responsive
+@media (max-width: 767px) {
+  .menuGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .genderColumn {
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    max-height: 30vh;
+  }
+
+  .categoryColumn {
+    max-height: 30vh;
+  }
+}
+

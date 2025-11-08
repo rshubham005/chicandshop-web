@@ -1,0 +1,237 @@
+/* Hero Banner Styles */
+.banner {
+  max-height: 60vh;
+  position: relative;
+
+  .swiper {
+    width: 100%;
+    height: 100%;
+    max-height: 60vh;
+
+    .bannerSlide {
+      width: 100vw;
+      max-height: 60vh;
+
+        .slideContent {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          max-height: 60vh;
+          background-color: #abdbe3;
+          padding-top: 50px;
+          padding-bottom: 50px;
+
+        .imageRow {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          height: 100%;
+          max-height: 60vh;
+          position: relative;
+
+          .imageCol {
+            padding-top: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+
+            &.imageColLeft {
+              flex: 1;
+            }
+
+            &.imageColRight {
+              flex: 1;
+            }
+
+            &.introBanner {
+              width: 100%;
+              padding: 0 !important;
+
+              img {
+                max-height: unset !important;
+                min-height: 60vh !important;
+                width: auto !important;
+              }
+            }
+
+            .bannerImage {
+              max-height: 60vh;
+              width: auto;
+              height: auto;
+              object-fit: contain;
+              margin: auto;
+            }
+          }
+        }
+
+        .overlay {
+          width: 100%;
+          height: 100%;
+          position: absolute;
+          z-index: 99;
+          bottom: 0;
+          background-color: rgba(0, 0, 0, 0.1);
+          color: #fff;
+          box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          .overlayContainer {
+            width: 100%;
+            padding-right: 10px;
+            padding-left: 10px;
+            margin-right: auto;
+            margin-left: auto;
+            text-align: center;
+
+            .customFont {
+              font-family: "Segoe Script", "Savoye LET", serif;
+              font-size: 40px;
+              line-height: 1;
+              text-align: center;
+              margin: 0;
+              font-weight: 700;
+              text-transform: capitalize;
+            }
+
+            h2 {
+              font-size: 40px;
+              line-height: 1;
+              text-align: center;
+              margin: 0;
+              font-weight: 700;
+              text-transform: capitalize;
+            }
+
+            .welcomeDescription {
+              font-size: 30px;
+            }
+
+            h3 {
+              font-size: 48px;
+              font-weight: 600;
+              line-height: 1.1;
+              text-align: center;
+              margin: 0;
+              text-transform: uppercase;
+            }
+
+            .mb2 {
+              margin-bottom: 8px !important;
+            }
+
+            .separator {
+              margin: -11px 0 11px;
+
+              .divider {
+                margin: 22px auto;
+                background: transparent;
+                text-align: center;
+
+                hr {
+                  border: 0;
+                  border-top: 1px solid #fff;
+                  margin: 18px auto;
+                  width: 50px;
+                  height: 4px;
+                  background-color: #000;
+                }
+              }
+            }
+
+            .buttonContainer {
+              margin: 0;
+              text-align: center;
+
+              .shopButton {
+                border-radius: 0;
+                font-weight: 600;
+                font-size: 1rem;
+                width: 220px;
+                height: 56px;
+                background: transparent;
+                color: #fff;
+                border: 1px solid #fff;
+                cursor: pointer;
+                transition: all 0.2s;
+
+                &:hover {
+                  background: rgba(255, 255, 255, 0.1);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 385px) {
+  .banner {
+    .overlayContainer {
+      h3 {
+        font-size: 36px !important;
+      }
+
+      .welcomeDescription {
+        font-size: 28px !important;
+        font-weight: normal !important;
+      }
+    }
+  }
+}
+
+@media all and (orientation: portrait) {
+  .banner {
+    height: 60vh;
+    max-height: 60vh;
+
+    .bannerSlide {
+      max-height: 60vh;
+
+      .imageRow {
+        height: 60vh;
+
+        .imageCol {
+          &.introBanner {
+            img {
+              max-height: unset !important;
+              min-height: 60vh !important;
+              width: auto !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media all and (orientation: landscape) {
+  .banner {
+    height: 70vh;
+    max-height: 70vh;
+
+    .bannerSlide {
+      max-height: 70vh;
+
+      .imageRow {
+        height: 70vh;
+
+        .imageCol {
+          &.introBanner {
+            img {
+              max-height: unset !important;
+              height: auto !important;
+              min-width: 100vw !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+

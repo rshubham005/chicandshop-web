@@ -1,0 +1,2 @@
+export { TabsNavigation } from "./TabsNavigation";
+

@@ -1,0 +1,128 @@
+/**
+ * Simplify Payment Component Styles
+ * Adapted from Angular simplify.component.scss
+ */
+.paymentContainer {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  flex-shrink: 0;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.headerCol {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding-left: 0.5rem;
+
+  h3 {
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 500;
+  }
+
+  .centered {
+    text-align: center;
+    width: 100%;
+  }
+}
+
+.logosCol {
+  text-align: right;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.5rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+
+  &:hover {
+    color: #000;
+  }
+
+  span {
+    font-size: 2rem;
+    line-height: 1;
+  }
+}
+
+.warningRow {
+  background: #dce0df;
+  margin: 0.5rem 1rem 0;
+  padding: 0.75rem;
+}
+
+.warn {
+  p {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    font-size: 0.875rem;
+    color: #333;
+
+    .icon {
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    span:last-child {
+      flex: 1;
+    }
+  }
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.payContainer {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.payFrame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  flex: 1;
+}
+
+// Responsive adjustments
+@media screen and (max-width: 640px) {
+  .headerRow {
+    padding: 0.5rem;
+  }
+
+  .warningRow {
+    margin: 0.5rem 0.5rem 0;
+    padding: 0.5rem;
+  }
+}
+

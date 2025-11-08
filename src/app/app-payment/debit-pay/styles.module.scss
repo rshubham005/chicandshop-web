@@ -1,0 +1,25 @@
+/**
+ * Debit Payment Page Styles
+ * Adapted from Angular naps.component.scss
+ */
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.message {
+  margin-top: 2rem;
+  font-size: 1rem;
+  color: #666;
+  text-align: center;
+}
+
+.form {
+  display: none;
+}
+

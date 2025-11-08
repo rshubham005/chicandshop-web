@@ -1,0 +1,287 @@
+.loginPage {
+  letter-spacing: 0.5px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  .header {
+    padding: 0;
+    max-height: 56.8px;
+    margin: 0;
+
+    .headerRow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0;
+      max-height: 56.8px;
+      margin: 0;
+
+      .logoCol {
+        padding: 0;
+        cursor: pointer;
+
+        .logo {
+          min-height: 56.58px;
+          min-width: 53px;
+          padding-left: 5px;
+          object-fit: contain;
+        }
+      }
+
+      .logosCol {
+        text-align: right;
+
+        .closeButton {
+          vertical-align: middle;
+          height: 48px;
+          width: 48px;
+          padding: 0;
+          border: none;
+          background: transparent;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          svg {
+            font-size: 40px;
+            stroke-width: 16px;
+          }
+        }
+      }
+    }
+  }
+
+  .content {
+    flex: 1;
+    padding: 24px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    .contentCol {
+      max-width: 540px;
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+
+  .loginRow {
+    margin-bottom: 24px;
+
+    .titleCol {
+      text-align: center;
+      margin-bottom: 16px;
+
+      h6 {
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin: 0;
+      }
+    }
+
+    .fieldCol {
+      margin-bottom: 16px;
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      .inputWrapper {
+        position: relative;
+        border: 1px solid #666;
+        border-radius: 3px;
+
+        .input {
+          width: 100%;
+          padding: 12px;
+          border: none;
+          background: transparent;
+          font-size: 14px;
+          outline: none;
+
+          &::placeholder {
+            color: #000;
+            opacity: 1;
+          }
+        }
+
+        .togglePassword {
+          position: absolute;
+          right: 12px;
+          top: 50%;
+          transform: translateY(-50%);
+          background: transparent;
+          border: none;
+          cursor: pointer;
+          font-size: 12px;
+          color: #666;
+        }
+      }
+
+      .errorText {
+        display: block;
+        color: #eb445a;
+        font-size: 12px;
+        margin-top: 4px;
+        padding-left: 8px;
+      }
+
+      .rememberItem {
+        display: flex;
+        align-items: center;
+        border: none;
+        padding: 0;
+
+        .checkbox {
+          margin-right: 8px;
+          width: 17px;
+          height: 17px;
+          border-radius: 0;
+          border: 1px solid #000;
+          cursor: pointer;
+        }
+
+        label {
+          margin: 0;
+          font-size: 14px;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .forgotPwdCol {
+      margin-bottom: 5px;
+      text-align: center;
+
+      .forgotPwdText {
+        width: 100%;
+        font-size: 14px;
+        cursor: pointer;
+        background: transparent;
+        border: none;
+        padding: 8px;
+        text-decoration: underline;
+
+        &:hover {
+          background: #f3f3f3;
+        }
+      }
+    }
+
+    .loginBtn {
+      border-radius: 0;
+      height: 44px;
+      width: 100%;
+      background: #000;
+      color: #fff;
+      font-size: 20px;
+      letter-spacing: 1px;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s;
+
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+
+      &:hover:not(:disabled) {
+        opacity: 0.9;
+      }
+    }
+
+    .errorMessage {
+      color: #eb445a;
+      font-size: 14px;
+      text-align: center;
+      margin-top: 8px;
+      padding: 8px;
+      background: #ffeaea;
+      border-radius: 3px;
+    }
+  }
+
+  .divider {
+    min-height: 1px;
+    background: #e0e0e0;
+    margin: 24px 0;
+  }
+
+  .registerRow {
+    margin-top: 24px;
+
+    .titleCol {
+      text-align: center;
+      margin-bottom: 16px;
+
+      h6 {
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin: 0;
+      }
+    }
+
+    .fieldCol {
+      margin-bottom: 16px;
+
+      .textCenter {
+        text-align: center;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      .registerBtn {
+        width: 100%;
+        border-radius: 0;
+        background: #e9e9e9;
+        color: #000;
+        height: 44px;
+        font-size: 16px;
+        letter-spacing: 1px;
+        border: none;
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover {
+          background: #000;
+          color: #fff;
+        }
+      }
+
+      .linkText {
+        display: block;
+        width: 100%;
+        font-size: 14px;
+        text-align: center;
+        color: #000;
+        text-decoration: underline;
+        padding: 8px;
+
+        &:hover {
+          background: #f3f3f3;
+        }
+      }
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 576px) {
+  .loginPage {
+    .content {
+      padding: 16px;
+
+      .contentCol {
+        max-width: 100%;
+      }
+    }
+  }
+}
+

@@ -1,0 +1,723 @@
+/* Product Detail Page Styles */
+.productDetail {
+  width: 100%;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+/* Mobile View */
+.mobileView {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  .imageSlider {
+    position: relative;
+    width: 100%;
+    min-height: 60vh;
+    max-height: 60vh;
+    background: #f3f3f3;
+    overflow: visible;
+
+    .backdrop {
+      height: 200%;
+      width: 100%;
+      background: black;
+      position: absolute;
+      z-index: 10;
+      opacity: 0.5;
+    }
+
+    .navBtn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 25px;
+      z-index: 2;
+      height: 32px;
+      width: 32px;
+      text-align: center;
+      background: #fff;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+      color: #000;
+
+      &:hover {
+        background: #f3f3f3;
+      }
+
+      &.left {
+        left: 16px;
+      }
+
+      &.right {
+        right: 16px;
+      }
+
+      svg {
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+    .productSwiper {
+      width: 100%;
+      height: 100%;
+
+      .productSlide {
+        width: 100%;
+        height: 100%;
+
+        .swiper-zoom-container {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .productImage {
+          max-width: 90%;
+          max-height: 90%;
+          object-fit: contain;
+          cursor: zoom-in;
+        }
+      }
+    }
+
+    .backFab {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 5;
+      background: rgba(255, 255, 255, 0.9);
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      color: #000;
+
+      &:hover {
+        background: #fff;
+        transform: scale(1.1);
+      }
+
+      svg {
+        width: 22px;
+        height: 22px;
+        stroke-width: 2;
+      }
+    }
+
+    .wishFab {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 5;
+      background: rgba(255, 255, 255, 0.9);
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      color: #000;
+
+      &:hover {
+        background: #fff;
+        transform: scale(1.1);
+      }
+
+      svg {
+        width: 22px;
+        height: 22px;
+        stroke-width: 2;
+
+        &.filled {
+          fill: #eb445a;
+          stroke: #eb445a;
+        }
+      }
+    }
+  }
+
+  .productInfo {
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .titleRow {
+      text-align: center;
+      min-height: 52px;
+      font: normal normal 14px/18px "FuturaStd-Medium", "Arial", Times, sans-serif;
+      color: #000;
+
+      .brandName {
+        font-weight: 600;
+        text-transform: uppercase;
+        margin-bottom: 8px;
+      }
+
+      .productName {
+        color: #999;
+        font-size: 14px;
+        letter-spacing: 0.8px;
+        margin-bottom: 8px;
+      }
+
+      .price {
+        font-size: 16px;
+        color: #8a1538;
+        font-weight: 100;
+      }
+    }
+
+    .colorSizeRow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-top: 1px solid #e6e6e6;
+      border-bottom: 1px solid #e6e6e6;
+
+      .colorCol {
+        flex: 1;
+
+        .colorBtn {
+          background: transparent;
+          border: none;
+          color: #000;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 14px;
+          padding: 0;
+
+          .colorSwatch {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 1px solid #e9e9e9;
+            display: inline-block;
+          }
+
+          svg {
+            width: 16px;
+            height: 16px;
+          }
+        }
+      }
+
+      .sizeCol {
+        text-align: right;
+
+        .sizeBtn {
+          background: transparent;
+          border: none;
+          color: #000;
+          cursor: pointer;
+          font-size: 14px;
+          padding: 0;
+
+          span {
+            border-bottom: 1px solid #000;
+          }
+        }
+      }
+    }
+
+    .btnsRow {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+
+      .sizeSelectBtn {
+        width: 100%;
+        padding: 12px 16px;
+        background: transparent;
+        color: #000;
+        border: 1px solid #ccc;
+        border-radius: 0;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 14px;
+        transition: all 0.2s;
+
+        &:hover {
+          background: #f3f3f3;
+        }
+
+        svg {
+          width: 16px;
+          height: 16px;
+        }
+      }
+
+      .addToBagBtn {
+        width: 100%;
+        padding: 14px 24px;
+        background: #000;
+        color: #fff;
+        border: none;
+        border-radius: 0;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+        transition: all 0.2s;
+
+        &:hover:not(:disabled) {
+          background: #333;
+        }
+
+        &:disabled {
+          opacity: 0.5;
+          cursor: not-allowed;
+        }
+      }
+    }
+
+    .wishShareRow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+
+      .wishBtn,
+      .shareBtn {
+        background: transparent;
+        border: none;
+        color: #000;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        padding: 0;
+        transition: all 0.2s;
+
+        &:hover {
+          opacity: 0.7;
+        }
+
+        svg {
+          width: 20px;
+          height: 20px;
+          stroke-width: 2;
+
+          &.filled {
+            fill: #eb445a;
+            stroke: #eb445a;
+          }
+        }
+      }
+    }
+
+    .sharedMsg {
+      text-align: center;
+      color: #2dd36f;
+      font-size: 14px;
+      padding: 8px;
+    }
+  }
+}
+
+/* Desktop/Tablet View */
+.desktopView {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  .imageGrid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    max-width: calc(100% - 400px);
+
+    .imageCard {
+      position: relative;
+      min-height: 80vh;
+      max-height: 80vh;
+      background: #f3f3f3;
+      cursor: pointer;
+      transition: all 0.2s;
+      overflow: hidden;
+
+      &:hover {
+        background: #e9e9e9;
+      }
+
+      .gridImage {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 16px;
+      }
+    }
+  }
+
+  .detailCol {
+    flex: 0 0 320px;
+    max-width: 320px;
+    position: sticky;
+    top: 58px;
+    height: fit-content;
+    font: normal normal 14px/14px "FuturaStd-Medium", "Arial", Times, sans-serif;
+    letter-spacing: 0.5px;
+
+    .detailColInner {
+      display: flex;
+      flex-direction: column;
+      min-height: calc(100vh - 116px);
+      gap: 24px;
+
+      .titleRow {
+        min-height: 52px;
+        font: normal normal 14px/18px "FuturaStd-Medium", "Arial", Times, sans-serif;
+        color: #000;
+
+        .brandName {
+          font-weight: 600;
+          text-transform: uppercase;
+          margin-bottom: 8px;
+        }
+
+        .productNameRow {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          margin-bottom: 8px;
+
+          .productName {
+            color: #999;
+            font-size: 14px;
+            letter-spacing: 0.8px;
+            flex: 1;
+          }
+
+          .wishButton {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #000;
+            transition: all 0.2s;
+
+            &:hover {
+              transform: scale(1.1);
+            }
+
+            svg {
+              width: 22px;
+              height: 22px;
+              stroke-width: 2;
+
+              &.filled {
+                fill: #eb445a;
+                stroke: #eb445a;
+              }
+            }
+          }
+        }
+
+        .price {
+          margin-top: 8px;
+          font-size: 18px;
+          color: #8a1538;
+          font-weight: 100;
+        }
+      }
+
+      .detailButtons {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 20px;
+        margin-bottom: 25px;
+
+        .detailBtn {
+          background: transparent;
+          border: none;
+          border-bottom: 1px solid #000;
+          color: #000;
+          cursor: pointer;
+          font-size: 14px;
+          text-align: left;
+          padding: 8px 0;
+          transition: all 0.2s;
+
+          &:hover {
+            border-bottom-color: #333;
+          }
+        }
+      }
+
+      .selectionRow {
+        border-top: 1px solid #e6e6e6;
+        border-bottom: 1px solid #e6e6e6;
+        padding: 16px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .colorCol {
+          .colorSelectBtn {
+            background: transparent;
+            border: none;
+            color: #000;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            padding: 8px 0;
+            transition: all 0.2s;
+
+            &:hover {
+              opacity: 0.7;
+            }
+
+            .colorSwatch {
+              width: 20px;
+              height: 20px;
+              border-radius: 50%;
+              border: 1px solid #e9e9e9;
+              display: inline-block;
+            }
+
+            svg {
+              width: 16px;
+              height: 16px;
+            }
+          }
+        }
+
+        .sizeCol {
+          .sizeSelectBtn,
+          .sizeBtn {
+            width: 100%;
+            padding: 12px 16px;
+            background: transparent;
+            color: #000;
+            border: 1px solid #ccc;
+            border-radius: 0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 14px;
+            transition: all 0.2s;
+
+            &:hover {
+              background: #f3f3f3;
+            }
+
+            svg {
+              width: 16px;
+              height: 16px;
+            }
+          }
+
+          .sizeBtn {
+            span {
+              border-bottom: 1px solid #000;
+            }
+          }
+        }
+      }
+
+      .addToBagBtn {
+        width: 100%;
+        padding: 14px 24px;
+        background: #000;
+        color: #fff;
+        border: none;
+        border-radius: 0;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+        transition: all 0.2s;
+
+        &:hover:not(:disabled) {
+          background: #333;
+        }
+
+        &:disabled {
+          opacity: 0.5;
+          cursor: not-allowed;
+        }
+      }
+
+      .descriptionSection {
+        padding-top: 24px;
+        font: normal normal 14px/22px "FuturaStd-Medium", "Arial", Times, sans-serif;
+
+        .conditionBlock {
+          background: #eee;
+          padding: 16px;
+          margin-bottom: 16px;
+
+          .conditionTitle {
+            background: transparent;
+            border: none;
+            color: #000;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: underline;
+            padding: 0;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+
+            &:hover {
+              opacity: 0.7;
+            }
+          }
+
+          .conditionDetails {
+            padding-left: 16px;
+            font-size: 12px;
+            color: #666;
+          }
+        }
+
+        .detailList {
+          padding-inline-start: 15px;
+          list-style: none;
+
+          li:first-child {
+            margin-left: -15px;
+          }
+
+          li {
+            margin-bottom: 8px;
+            line-height: 22px;
+          }
+        }
+      }
+
+      .relatedSection {
+        padding-top: 24px;
+
+        .relatedTitle {
+          font-size: 18px;
+          font-weight: 600;
+          margin-bottom: 16px;
+          color: #000;
+        }
+
+        .relatedGrid {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+      }
+    }
+  }
+}
+
+/* Related Products Section */
+.relatedSection {
+  padding: 40px 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  .relatedTitle {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: #000;
+    text-align: center;
+  }
+
+  .relatedGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+
+    @media (max-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    @media (min-width: 1025px) {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 576px) {
+  .desktopView {
+    .imageGrid {
+      .imageCard {
+        min-height: 40vh !important;
+        max-height: 40vh !important;
+      }
+    }
+  }
+}
+
+@media (min-width: 577px) and (max-width: 767px) {
+  .mobileView {
+    .imageSlider {
+      min-height: 70vh;
+      max-height: 70vh;
+    }
+  }
+
+  .desktopView {
+    .imageGrid {
+      .imageCard {
+        min-height: 50vh !important;
+        max-height: 50vh !important;
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .desktopView {
+    .imageGrid {
+      grid-template-columns: repeat(2, 1fr);
+
+      .imageCard {
+        min-height: 80vh;
+        max-height: 80vh;
+      }
+    }
+  }
+}
+

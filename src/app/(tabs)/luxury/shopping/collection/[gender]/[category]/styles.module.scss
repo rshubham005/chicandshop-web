@@ -1,0 +1,43 @@
+.collectionPage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  .viewHeader {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #fff;
+    border-bottom: 1px solid #dfdfdf;
+
+    .menuToolbar {
+      padding: 12px 16px;
+
+      .filterRow {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+
+        .filterCol {
+          flex: 1;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+        }
+
+        .viewCol {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+        }
+      }
+    }
+  }
+
+  .collectionContent {
+    flex: 1;
+    padding: 24px 16px;
+  }
+}
+

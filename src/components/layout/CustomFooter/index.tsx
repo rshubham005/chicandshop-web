@@ -1,0 +1,2 @@
+export { CustomFooter } from "./CustomFooter";
+

@@ -1,0 +1,424 @@
+/* Product Card Styles */
+.productCard {
+  box-shadow: none;
+  width: 100%;
+  border-radius: 0;
+  margin-bottom: 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #f3f3f3;
+  transition: all 0.2s;
+
+  &.sold {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+
+  &.lastSeen {
+    border-bottom: 3px solid #e9e9e9;
+  }
+
+  &.zoom {
+    background: #f3f3f3;
+    opacity: 1;
+  }
+
+  .soldOut {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 600;
+    z-index: 10;
+  }
+
+  .productCardContent {
+    min-height: 60vh;
+    max-height: 60vh;
+    margin-bottom: 8px;
+    position: relative;
+    background: #f3f3f3;
+    cursor: pointer;
+    overflow: hidden;
+
+    img,
+    .productImage {
+      max-height: 90%;
+      max-width: 90%;
+      width: auto;
+      height: auto;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+      object-fit: contain;
+    }
+
+    .imageFab {
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+    }
+
+    .imageCarousel {
+      height: 60vh;
+      position: relative;
+      overflow: visible;
+
+      .navBtn {
+        display: none;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 25px;
+        z-index: 2;
+        height: 32px;
+        width: 32px;
+        text-align: center;
+        background: #fff;
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover {
+          background: #f3f3f3;
+        }
+
+        &.leftNav {
+          left: 16px;
+        }
+
+        &.rightNav {
+          right: 16px;
+        }
+      }
+
+      .productSwiper {
+        height: 100%;
+        overflow: visible;
+
+        .productSlide {
+          height: 100%;
+
+          .swiper-zoom-container {
+            width: 100%;
+            height: 100%;
+          }
+        }
+      }
+    }
+
+    .imageContainer {
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+
+    &:hover {
+      .navBtn {
+        display: block;
+      }
+
+      .addBagFab {
+        display: block;
+      }
+    }
+
+    .displayedFab {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 5;
+
+      .resellRow {
+        position: relative;
+
+        &::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          border-top: 10px solid #000;
+          border-right: 10px solid transparent;
+          border-bottom: 10px solid #000;
+          width: 110px;
+        }
+
+        .resellButton {
+          height: 20px;
+          color: #fff;
+          padding-left: 5px;
+          background: transparent;
+          border: none;
+          font-size: 12px;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .wishFab {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 5;
+
+      .wishButton {
+        background: transparent;
+        border: none;
+        width: 28px;
+        height: 28px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+
+        &:hover {
+          transform: scale(1.1);
+        }
+
+        svg {
+          width: 22px;
+          height: 22px;
+          stroke-width: 2;
+
+          &.filled {
+            fill: #eb445a;
+            stroke: #eb445a;
+          }
+        }
+      }
+    }
+
+    .addBagFab {
+      display: none;
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      width: calc(100% - 16px);
+      height: 38px;
+      z-index: 5;
+
+      .addBagButton {
+        width: 100%;
+        height: 100%;
+        background: #fff;
+        color: #000;
+        border: none;
+        border-radius: 0;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+        transition: all 0.2s;
+
+        &:hover {
+          background: #000;
+          color: #fff;
+        }
+      }
+    }
+  }
+
+  .productFooter {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+    min-height: 134px;
+    padding-bottom: 8px;
+
+    .titleRow {
+      flex: 1 0 auto;
+      min-height: 52px;
+      font: normal normal 14px/18px "FuturaStd-Medium", "Arial", Times, sans-serif;
+      color: #000;
+      padding: 8px;
+      text-align: center;
+
+      .brandName {
+        font-weight: 600;
+        text-transform: uppercase;
+        margin-bottom: 4px;
+      }
+
+      .productName {
+        color: #666666;
+        font-size: 14px;
+        letter-spacing: 0.8px;
+        margin-bottom: 4px;
+      }
+
+      .variants {
+        color: #156b82;
+        margin: 5px 0;
+        font-size: 12px;
+
+        span {
+          padding: 5px;
+        }
+      }
+    }
+
+    .listViewTitleRow {
+      flex: 0 1 auto;
+    }
+
+    .priceRow {
+      font: normal normal 14px/18px "FuturaStd-Medium", "Arial", Times, sans-serif;
+      color: #000;
+      text-align: center;
+      padding: 8px;
+
+      .price {
+        color: #8a1538;
+        font-weight: 100;
+        font-size: 16px;
+      }
+    }
+
+    .btnsRow {
+      display: flex;
+      gap: 8px;
+      padding: 8px;
+
+      .sizeCol {
+        flex: 1;
+        max-width: 70%;
+
+        .sizeBtn {
+          height: 38px;
+          width: 100%;
+          background: transparent;
+          color: #000;
+          border: 1px solid #ccc;
+          border-radius: 0;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 0 12px;
+          font-size: 14px;
+
+          &:hover {
+            background: #f3f3f3;
+          }
+
+          svg {
+            margin-left: auto;
+          }
+        }
+      }
+
+      .buttonCol {
+        flex: 1;
+        max-width: 50%;
+      }
+
+      .fullCol {
+        flex: 1;
+        width: 100%;
+      }
+
+      .shopBtn {
+        height: 38px;
+        width: 100%;
+        border: 1px solid #000;
+        border-radius: 0;
+        background: #fff;
+        color: #000;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+        transition: all 0.2s;
+
+        &:hover {
+          background: #000;
+          color: #fff;
+        }
+
+        &:disabled {
+          opacity: 0.5;
+          cursor: not-allowed;
+        }
+      }
+    }
+  }
+
+  /* List View Styles */
+  &.listView {
+    display: flex;
+    flex-direction: row;
+    min-height: 300px;
+    max-height: 300px;
+
+    .productCardContent {
+      min-height: auto;
+      max-height: 300px;
+      width: 40%;
+      margin-bottom: 0;
+      margin-right: 16px;
+
+      .navBtn {
+        display: block;
+      }
+
+      .productSwiper {
+        height: 100%;
+
+        .productSlide {
+          height: 100%;
+        }
+      }
+    }
+
+    .productFooter {
+      flex: 1;
+      min-height: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      .titleRow {
+        flex: 1;
+      }
+
+      .priceRow {
+        padding: 0;
+        margin: 8px 0;
+      }
+    }
+  }
+}
+
+/* Responsive Styles */
+@media only screen and (max-width: 768px) {
+  .productCard {
+    .productCardContent {
+      min-height: 50vh;
+      max-height: 50vh;
+    }
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .productCard {
+    .productCardContent {
+      min-height: 45vh;
+      max-height: 45vh;
+    }
+  }
+}
+

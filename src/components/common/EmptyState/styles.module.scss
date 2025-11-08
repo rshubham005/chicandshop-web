@@ -1,0 +1,197 @@
+// Empty State Styles
+// Migrated from Angular CustomEmptyComponent
+
+.emptyState {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  height: 60vh;
+  margin: 0 auto;
+  text-align: center;
+  font-family: 'Maison Neue', Arial, sans-serif;
+  font-weight: 300;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptySvg {
+  max-width: 100%;
+  padding: 5rem 3rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+
+  #oval,
+  #plus,
+  #diamond,
+  #bubble-rounded {
+    animation: plopp 4s ease-out infinite;
+  }
+
+  #oval:nth-child(1),
+  #plus:nth-child(1),
+  #diamond:nth-child(1),
+  #bubble-rounded:nth-child(1) {
+    animation-delay: -240ms;
+  }
+
+  #oval:nth-child(2),
+  #plus:nth-child(2),
+  #diamond:nth-child(2),
+  #bubble-rounded:nth-child(2) {
+    animation-delay: -480ms;
+  }
+
+  #oval:nth-child(3),
+  #plus:nth-child(3),
+  #diamond:nth-child(3),
+  #bubble-rounded:nth-child(3) {
+    animation-delay: -720ms;
+  }
+
+  #oval:nth-child(4),
+  #plus:nth-child(4),
+  #diamond:nth-child(4),
+  #bubble-rounded:nth-child(4) {
+    animation-delay: -960ms;
+  }
+
+  #oval:nth-child(5),
+  #plus:nth-child(5),
+  #diamond:nth-child(5),
+  #bubble-rounded:nth-child(5) {
+    animation-delay: -1200ms;
+  }
+
+  #oval:nth-child(6),
+  #plus:nth-child(6),
+  #diamond:nth-child(6),
+  #bubble-rounded:nth-child(6) {
+    animation-delay: -1440ms;
+  }
+
+  #oval:nth-child(7),
+  #plus:nth-child(7),
+  #diamond:nth-child(7),
+  #bubble-rounded:nth-child(7) {
+    animation-delay: -1680ms;
+  }
+
+  #oval:nth-child(8),
+  #plus:nth-child(8),
+  #diamond:nth-child(8),
+  #bubble-rounded:nth-child(8) {
+    animation-delay: -1920ms;
+  }
+
+  #oval:nth-child(9),
+  #plus:nth-child(9),
+  #diamond:nth-child(9),
+  #bubble-rounded:nth-child(9) {
+    animation-delay: -2160ms;
+  }
+
+  #oval:nth-child(10),
+  #plus:nth-child(10),
+  #diamond:nth-child(10),
+  #bubble-rounded:nth-child(10) {
+    animation-delay: -2400ms;
+  }
+
+  #oval:nth-child(11),
+  #plus:nth-child(11),
+  #diamond:nth-child(11),
+  #bubble-rounded:nth-child(11) {
+    animation-delay: -2640ms;
+  }
+
+  #oval:nth-child(12),
+  #plus:nth-child(12),
+  #diamond:nth-child(12),
+  #bubble-rounded:nth-child(12) {
+    animation-delay: -2880ms;
+  }
+
+  #oval:nth-child(13),
+  #plus:nth-child(13),
+  #diamond:nth-child(13),
+  #bubble-rounded:nth-child(13) {
+    animation-delay: -3120ms;
+  }
+
+  #oval:nth-child(14),
+  #plus:nth-child(14),
+  #diamond:nth-child(14),
+  #bubble-rounded:nth-child(14) {
+    animation-delay: -3360ms;
+  }
+
+  #oval:nth-child(15),
+  #plus:nth-child(15),
+  #diamond:nth-child(15),
+  #bubble-rounded:nth-child(15) {
+    animation-delay: -3600ms;
+  }
+
+  #oval:nth-child(16),
+  #plus:nth-child(16),
+  #diamond:nth-child(16),
+  #bubble-rounded:nth-child(16) {
+    animation-delay: -3840ms;
+  }
+
+  #bg-line:nth-child(2) {
+    fill-opacity: 0.3;
+  }
+
+  #bg-line:nth-child(3) {
+    fill-opacity: 0.4;
+  }
+}
+
+.emptyImg {
+  position: relative;
+  width: 80px;
+  height: auto;
+  z-index: 1;
+  margin-bottom: 1rem;
+}
+
+.emptyText {
+  position: relative;
+  z-index: 1;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+  margin-top: 1rem;
+}
+
+.emptyMessage {
+  position: relative;
+  z-index: 1;
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0;
+  margin-top: 1rem;
+}
+
+@keyframes plopp {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate(0, -10px);
+    opacity: 0;
+  }
+}
+

@@ -1,0 +1,152 @@
+/* Gender Sections Styles */
+.sectionGrid {
+  margin-top: 0;
+
+  .adultsRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+
+    .sectionCol {
+      &:first-child {
+        text-align: right;
+      }
+
+      .sectionCard {
+        position: relative;
+        border-radius: 0;
+        box-shadow: none;
+        overflow: hidden;
+        height: 550px;
+
+        .sectionImg {
+          width: 100%;
+          height: 100%;
+          display: block;
+          object-fit: cover;
+        }
+
+        .adultsFab {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          cursor: pointer;
+          min-width: 12.5rem;
+          text-align: center;
+          background: #000;
+          width: 100%;
+          max-width: max-content;
+          z-index: 10;
+
+          &.womenFab {
+            left: 75%;
+          }
+
+          &.menFab {
+            left: 25%;
+          }
+
+          .shopButton {
+            border-radius: 0;
+            font-weight: 600;
+            font-size: 0.875rem;
+            width: 95%;
+            height: 51px;
+            background: #000;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s;
+
+            &:hover {
+              background: #f3f3f3;
+              color: #000;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .kidsRow {
+    margin-top: 50px;
+    position: relative;
+
+    .sectionCard {
+      position: relative;
+      border-radius: 0;
+      box-shadow: none;
+      overflow: hidden;
+      text-align: center;
+      height: 550px;
+
+      .sectionImg {
+        width: 100%;
+        height: 100%;
+        display: block;
+        margin-left: auto;
+        object-fit: cover;
+      }
+
+      .kidsFab {
+        position: absolute;
+        top: 50%;
+        left: 45%;
+        transform: translate(-50%, -50%);
+        cursor: pointer;
+        min-width: 12.5rem;
+        text-align: center;
+        background: #000;
+        width: 100%;
+        max-width: max-content;
+        z-index: 10;
+
+        .shopButton {
+          border-radius: 0;
+          font-weight: 600;
+          font-size: 0.875rem;
+          width: 95%;
+          height: 51px;
+          background: #000;
+          color: #fff;
+          border: none;
+          cursor: pointer;
+          transition: all 0.2s;
+
+          &:hover {
+            background: #f3f3f3;
+            color: #000;
+          }
+        }
+      }
+    }
+  }
+
+  .btnsRow {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border-radius: 0;
+
+    .menuBtn {
+      width: 100%;
+      height: 53px;
+      border-radius: 0;
+      background: #fff;
+      color: #000;
+      border: 0.125rem solid #000;
+      font-weight: 600;
+      font-size: 0.875rem;
+      display: block;
+      cursor: pointer;
+      transition: all 0.2s;
+
+      &:hover {
+        background: #000;
+        color: #fff;
+      }
+    }
+  }
+}
+

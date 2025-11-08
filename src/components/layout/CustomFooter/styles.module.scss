@@ -1,0 +1,404 @@
+// Footer Styles
+// Migrated from Angular CustomFooterComponent
+
+.footer {
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.footerGrid {
+  padding-right: 0;
+  padding-left: 0;
+  padding-inline-start: 0;
+  padding-inline-end: 0;
+
+  a {
+    color: black;
+    text-decoration: none;
+  }
+}
+
+// Top Section - Icons
+.markRow {
+  background: black;
+  color: white;
+  margin-top: 2rem;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 1280px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.markCol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.markItem {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  transition: opacity 0.2s;
+  width: 100%;
+  text-align: left;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.iconWrapper {
+  flex-shrink: 0;
+}
+
+.icon {
+  font-size: 3.75rem;
+  display: block;
+  line-height: 1;
+}
+
+.airplaneIcon {
+  transform: rotate(-45deg);
+}
+
+.reloadIcon {
+  transform: rotate(120deg);
+}
+
+.markText {
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  span {
+    text-decoration: underline;
+  }
+}
+
+// Links Section
+.linksRow {
+  background-color: hsla(210, 3%, 74%, 0.3);
+  margin-bottom: 0;
+  padding: 2rem 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+// Logo Column
+.logoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.logo {
+  width: 50%;
+  height: auto;
+  object-fit: contain;
+}
+
+.email {
+  color: #5c5c5c;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.socialLink {
+  text-decoration: none;
+  margin-right: 10px;
+  height: 30px;
+  width: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+
+  img {
+    height: 30px;
+    width: 30px;
+  }
+}
+
+.instagramLink {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.25);
+  color: #fff;
+  padding: 2px;
+
+  img {
+    height: 26px !important;
+    width: 26px !important;
+  }
+}
+
+.youtubeLink {
+  color: rgb(255, 0, 0);
+}
+
+// Shop Links Column
+.shopCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.shopCol button,
+.infoCol a,
+.newsletterCol a {
+  font-size: 0.75rem;
+  color: #000;
+  line-height: 1.875rem;
+  display: block;
+  cursor: pointer;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 0;
+  transition: color 0.2s;
+
+  &:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+}
+
+// Info Links Column
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.appDownload {
+  margin-top: 1rem;
+}
+
+.appDownload p {
+  font-size: 0.75rem;
+  color: #000;
+  line-height: 1.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.appButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+}
+
+.appButton {
+  background: #000;
+  max-width: 135px;
+  display: block;
+  border-radius: 0;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+.googleButton {
+  @media (max-width: 767px) {
+    margin-top: 16px;
+  }
+}
+
+// Newsletter Column
+.newsletterCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  @media (min-width: 768px) {
+    margin-left: auto;
+  }
+}
+
+.newsletterForm {
+  margin-top: 1rem;
+}
+
+.newsletterLabel {
+  font-size: 0.75rem;
+  color: #000;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.newsletterItem {
+  background: #000;
+  border: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  gap: 0.5rem;
+}
+
+.newsletterInput {
+  flex: 1;
+  border: 0;
+  padding: 0 1.25rem;
+  border-radius: 0;
+  color: #fff;
+  background-color: transparent;
+  line-height: 1.2;
+  letter-spacing: 0;
+  font-style: italic;
+  font-size: 0.75rem;
+  font-weight: 400;
+  height: 2.5rem;
+  outline: none;
+
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+}
+
+.newsletterButton {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.errorText {
+  color: var(--color-danger);
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+// Bottom Section - Copyright
+.rightsReservedRow {
+  background-color: hsla(210, 3%, 74%, 0.3);
+  margin: 0;
+  box-shadow: inset 0 0.0525rem 0 0 #f7f8f9;
+  height: 3.375rem;
+  color: #929292;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 1rem;
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem;
+  }
+}
+
+.borderText {
+  border-right: 2px solid #929292;
+  cursor: pointer;
+  padding-right: 10px;
+  padding-left: 10px;
+  background: none;
+  border-top: none;
+  border-bottom: none;
+  color: #929292;
+  font-size: 0.85rem;
+  transition: color 0.2s;
+
+  &:hover {
+    color: #000;
+  }
+
+  @media (max-width: 767px) {
+    border-right: none;
+    border-bottom: 2px solid #929292;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.rightsReservedRow span {
+  font-size: 0.85rem;
+  color: #929292;
+}
+
+// Responsive adjustments
+@media screen and (min-width: 940px) {
+  .sustainTxt {
+    margin-left: 25%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .signupCol {
+    margin-left: auto;
+  }
+}
+

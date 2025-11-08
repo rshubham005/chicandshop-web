@@ -1,0 +1,301 @@
+// Header Styles
+// Migrated from Angular CustomHeaderComponent
+
+.header {
+  order: 0;
+}
+
+.toolbar {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.toolbar.transBorder {
+  border-color: transparent;
+}
+
+.headerGrid {
+  padding: 0;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.logoCol {
+  min-height: 56.58px;
+  min-width: 53px;
+  padding: 5px;
+  padding-left: 5px;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.logo {
+  object-fit: contain;
+  width: 53px;
+  height: 57px;
+}
+
+.actionsCol {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+  gap: 0.25rem;
+}
+
+.iconBtn,
+.searchBtn {
+  background: none;
+  border: none;
+  padding: 9px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  vertical-align: middle;
+  position: relative;
+  color: #333;
+  font-size: 1.25rem;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+
+  svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+.searchBtn {
+  gap: 0.5rem;
+
+  span {
+    font-size: 0.9rem;
+  }
+}
+
+.menuBtn {
+  max-width: 48px;
+  height: 48px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.badge {
+  position: absolute;
+  top: 5px;
+  right: -5px;
+  font-size: 0.6em;
+  background-color: var(--color-danger);
+  color: white;
+  border-radius: 50%;
+  min-width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+  font-weight: bold;
+}
+
+.badgeOne {
+  padding: 2px 5px;
+}
+
+.badgeTwo {
+  padding: 2px 3px;
+  font-size: 0.55em;
+}
+
+// Desktop Menu Styles
+.desktopMenu {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 0 20px;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+  z-index: 9999;
+  height: 64px;
+}
+
+.logoImg {
+  object-fit: fill;
+  cursor: pointer;
+  width: 53px;
+  height: 57px;
+}
+
+.menuWrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: 2rem;
+}
+
+.hoverWrapper {
+  position: relative;
+}
+
+.mainMenuBtn {
+  height: 68px;
+  z-index: 11;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0 1rem;
+
+  span {
+    padding-bottom: 4px;
+    font-size: small;
+    font-weight: 500;
+    color: #333;
+  }
+
+  .caretIcon {
+    margin-top: -4px;
+    font-size: 0.75rem;
+    transition: transform 0.2s ease;
+  }
+
+  &.activeMenu {
+    span {
+      border-bottom: 1px solid #111;
+      color: #000;
+    }
+
+    .caretIcon {
+      transform: rotate(180deg);
+    }
+  }
+}
+
+.megaMenu {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  width: 100vw;
+  max-height: 75vh;
+  overflow: scroll;
+  background: white;
+  padding: 2rem 60px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 9999;
+  border-top: 1px solid #eee;
+  animation: slideDown 0.2s ease-in-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menuContent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  min-width: 150px;
+  max-height: 100%;
+  overflow: scroll;
+  
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  @media (max-width: 900px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.menuCol {
+  min-width: 200px;
+}
+
+.menuContainer {
+  a {
+    color: black;
+    text-decoration: none;
+  }
+}
+
+.menuHead {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+  
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.menuList {
+  padding-left: 0;
+  border-top: 1px solid #e6e6e6;
+  list-style-type: none;
+  margin-top: 0.5rem;
+  // Subcategories are visible by default (matching Angular behavior)
+  display: block;
+
+  li {
+    margin: 0;
+    padding: 0;
+
+    a {
+      display: block;
+      padding: 0.25rem 1rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: #333;
+
+      &:hover {
+        background: #f6f6f6;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transform: translateY(-4px);
+      }
+    }
+  }
+}
+
+.iconList {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navLink {
+  color: black;
+  text-decoration: none;
+  display: block;
+}
+
+// Responsive
+@media (max-width: 576px) {
+  .actionsCol {
+    gap: 0;
+  }
+}
+

@@ -1,0 +1,54 @@
+import { Id } from "./common";
+
+export interface Order extends Id {
+  orderDate: string;
+  num: number;
+  amount: number;
+  overWeightSurcharge: number;
+  freight: number;
+  payDiscount: number;
+  pay: string;
+  payDate: string;
+  address: string;
+  delivery: string;
+  deliveryPhone: string;
+  deliveryDate: string;
+  userId: string;
+  status: string;
+  date: string;
+  finishDate: string;
+  total: number;
+  userName?: string;
+  orderNo: string;
+  shippingNo: string;
+  order_invoice_prefix: string;
+  server0_user_id: string;
+  server0_user_coupon_id: string;
+  server1_user_id: number;
+  server1_order_status_id: number;
+  server1_payment_status_id: number;
+  server1_shipping_status_id: number;
+  firstname: string;
+  lastname: string;
+  telephone: string;
+  email: string;
+  server1_shipping_address_id: number;
+  shipping_company: string;
+  shipping_method: string;
+  shipping_method_key: string;
+  shipping_fees: number;
+  server1_payment_address_id: number;
+  payment_method: string;
+  payment_method_key: string;
+  payment_fees: number;
+  comment: string;
+  language_key: string;
+  nb_items: number;
+  currency: string;
+  discount: number;
+  tax: number;
+  totalWOtax: number;
+  totalWItax: number;
+  createdAt: Date;
+}
+
